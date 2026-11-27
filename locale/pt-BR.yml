@@ -18,4 +18,4 @@ pt-BR:
             gemfile_lock:
               commit_message: '%{gemfile_lock_path}: "bundle update".'
             rubocop_format:
-              commit_message: '**/*.rb: format with "rubocop".'
+              commit_message: '**/*.rb: formata com "rubocop".'
