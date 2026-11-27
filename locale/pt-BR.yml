@@ -15,6 +15,8 @@ pt-BR:
           changes:
             dependencies_requirements:
               commit_message: 'Gemspec#dependencies[*]: atualiza requisitos.'
+            gemfile_local:
+              commit_message: '%{gemfile_local_path}: atualiza.'
             gemfile_lock:
               commit_message: '%{gemfile_lock_path}: "bundle update".'
             rubocop_format:

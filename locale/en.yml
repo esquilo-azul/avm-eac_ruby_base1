@@ -15,6 +15,8 @@ en:
           changes:
             dependencies_requirements:
               commit_message: 'Gemspec#dependencies[*]: update requirements.'
+            gemfile_local:
+              commit_message: '%{gemfile_local_path}: update.'
             gemfile_lock:
               commit_message: '%{gemfile_lock_path}: "bundle update".'
             rubocop_format:

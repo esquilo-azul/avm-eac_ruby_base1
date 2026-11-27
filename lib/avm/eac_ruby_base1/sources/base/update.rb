@@ -21,6 +21,7 @@ module Avm
           # @param changes [Enumerable<Avm::Sources::Change>]
           def update_self_changes_before_subs
             super + [
+              ::Avm::EacRubyBase1::Sources::Update::Changes::GemfileLocal.new(self),
               ::Avm::EacRubyBase1::Sources::Update::Changes::GemfileLock.new(self)
             ]
           end
