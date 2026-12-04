@@ -15,7 +15,7 @@ Gem::Specification.new do |s|
   s.required_ruby_version = '>= 3.2' # rubocop:disable Gemspec/RequiredRubyVersion
 
   s.add_dependency 'aranha-parsers', '~> 0.29'
-  s.add_dependency 'avm', '~> 0.105', '>= 0.105.1'
+  s.add_dependency 'avm', '~> 0.107'
   s.add_dependency 'avm-eac_generic_base0', '~> 0.16', '>= 0.16.2'
   s.add_dependency 'eac_envs-http', '~> 0.7', '>= 0.7.2'
   s.add_dependency 'eac_ruby_base1', '~> 0.1', '>= 0.1.2'
